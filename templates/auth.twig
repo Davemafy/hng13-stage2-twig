@@ -1,0 +1,122 @@
+{% extends "base.twig" %}
+
+{% block title %}Login or Sign Up - TicketFlow{% endblock %}
+
+{% block content %}
+<div class="auth-page">
+    <div class="auth-container">
+        <div class="auth-tabs">
+            <button class="auth-tab active" data-tab="login">Login</button>
+            <button class="auth-tab" data-tab="signup">Sign Up</button>
+        </div>
+
+        <div class="auth-form-container">
+            <form id="loginForm" class="auth-form active">
+                <h2 class="form-title">Welcome Back</h2>
+                <p class="form-subtitle">Login to access your tickets</p>
+
+                <div class="form-group">
+                    <label for="loginEmail" class="form-label">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="loginEmail" 
+                        class="form-input" 
+                        placeholder="you@example.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <span class="form-error" id="loginEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword" class="form-label">Password</label>
+                    <input 
+                        type="password" 
+                        id="loginPassword" 
+                        class="form-input" 
+                        placeholder="Enter your password"
+                        required
+                        autocomplete="current-password"
+                    >
+                    <span class="form-error" id="loginPasswordError"></span>
+                </div>
+
+                <div class="form-error" id="loginFormError"></div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    Login
+                </button>
+            </form>
+
+            <form id="signupForm" class="auth-form">
+                <h2 class="form-title">Create Account</h2>
+                <p class="form-subtitle">Get started with TicketFlow</p>
+
+                <div class="form-group">
+                    <label for="signupName" class="form-label">Full Name</label>
+                    <input 
+                        type="text" 
+                        id="signupName" 
+                        class="form-input" 
+                        placeholder="John Doe"
+                        required
+                        autocomplete="name"
+                    >
+                    <span class="form-error" id="signupNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupEmail" class="form-label">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="signupEmail" 
+                        class="form-input" 
+                        placeholder="you@example.com"
+                        required
+                        autocomplete="email"
+                    >
+                    <span class="form-error" id="signupEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupPassword" class="form-label">Password</label>
+                    <input 
+                        type="password" 
+                        id="signupPassword" 
+                        class="form-input" 
+                        placeholder="Create a strong password"
+                        required
+                        autocomplete="new-password"
+                    >
+                    <span class="form-error" id="signupPasswordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupConfirmPassword" class="form-label">Confirm Password</label>
+                    <input 
+                        type="password" 
+                        id="signupConfirmPassword" 
+                        class="form-input" 
+                        placeholder="Confirm your password"
+                        required
+                        autocomplete="new-password"
+                    >
+                    <span class="form-error" id="signupConfirmPasswordError"></span>
+                </div>
+
+                <div class="form-error" id="signupFormError"></div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    Create Account
+                </button>
+            </form>
+        </div>
+
+        <div class="toast" id="authToast"></div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/auth.js"></script>
+{% endblock %}

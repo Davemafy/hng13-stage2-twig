@@ -1,0 +1,74 @@
+{% extends "base.twig" %}
+
+{% block title %}Dashboard - TicketFlow{% endblock %}
+
+{% block navigation %}
+<a href="/dashboard" class="nav-link active">Dashboard</a>
+<a href="/tickets" class="nav-link">Tickets</a>
+<button id="logoutBtn" class="btn btn-outline">Logout</button>
+{% endblock %}
+
+{% block content %}
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h2 class="page-title">Dashboard</h2>
+        <p class="page-subtitle" id="welcomeMessage">Welcome back!</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card stat-total">
+            <div class="stat-icon">📊</div>
+            <div class="stat-content">
+                <h3 class="stat-value" id="totalTickets">0</h3>
+                <p class="stat-label">Total Tickets</p>
+            </div>
+        </div>
+
+        <div class="stat-card stat-open">
+            <div class="stat-icon">🟢</div>
+            <div class="stat-content">
+                <h3 class="stat-value" id="openTickets">0</h3>
+                <p class="stat-label">Open Tickets</p>
+            </div>
+        </div>
+
+        <div class="stat-card stat-progress">
+            <div class="stat-icon">🟡</div>
+            <div class="stat-content">
+                <h3 class="stat-value" id="progressTickets">0</h3>
+                <p class="stat-label">In Progress</p>
+            </div>
+        </div>
+
+        <div class="stat-card stat-closed">
+            <div class="stat-icon">⚫</div>
+            <div class="stat-content">
+                <h3 class="stat-value" id="closedTickets">0</h3>
+                <p class="stat-label">Closed Tickets</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-actions">
+        <a href="/tickets" class="btn btn-primary btn-large">
+            Manage Tickets
+        </a>
+    </div>
+
+    <div class="recent-activity">
+        <h3 class="section-title">Quick Overview</h3>
+        <div class="activity-content">
+            <p class="activity-message" id="activityMessage">
+                Your tickets are organized and ready to manage. Head to the Ticket Management page to create, view, or update your tickets.
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="toast" id="dashboardToast"></div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/session.js"></script>
+<script src="/js/dashboard.js"></script>
+{% endblock %}
