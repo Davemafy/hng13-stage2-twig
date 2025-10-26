@@ -1,0 +1,78 @@
+{% extends "base.twig" %}
+
+{% block title %}Welcome to TicketFlow - Ticket Management Made Simple{% endblock %}
+
+{% block content %}
+<div class="landing-page">
+    <section class="hero-section">
+        <div class="hero-content">
+            <h2 class="hero-title">Streamline Your Ticket Management</h2>
+            <p class="hero-description">
+                Organize, track, and resolve tickets effortlessly with TicketFlow. 
+                A simple, powerful solution for managing your workflow.
+            </p>
+            <div class="hero-buttons">
+                <a href="/auth" class="btn btn-primary">Get Started</a>
+                <a href="/auth" class="btn btn-secondary">Login</a>
+            </div>
+        </div>
+        
+        <div class="decorative-circles">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+
+        <svg class="wave-separator" viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,58.7C960,64,1056,64,1152,58.7C1248,53,1344,43,1392,37.3L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z" fill="#ffffff"></path>
+        </svg>
+    </section>
+
+    <section class="features-section">
+        <h3 class="section-title">Why Choose TicketFlow?</h3>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📋</div>
+                <h4 class="feature-title">Easy Organization</h4>
+                <p class="feature-description">
+                    Keep all your tickets organized in one place with intuitive categorization.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h4 class="feature-title">Lightning Fast</h4>
+                <p class="feature-description">
+                    Experience instant updates and seamless performance with our optimized system.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h4 class="feature-title">Secure & Private</h4>
+                <p class="feature-description">
+                    Your data stays in your browser with client-side storage for maximum privacy.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h4 class="feature-title">Track Progress</h4>
+                <p class="feature-description">
+                    Monitor ticket status and get insights with real-time statistics.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-card">
+            <h3 class="cta-title">Ready to Get Started?</h3>
+            <p class="cta-description">
+                Join thousands of users managing their tickets efficiently with TicketFlow.
+            </p>
+            <a href="/auth" class="btn btn-primary btn-large">Create Your Account</a>
+        </div>
+    </section>
+</div>
+{% endblock %}
